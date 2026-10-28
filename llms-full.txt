@@ -2,7 +2,7 @@
 
 Canonical website: https://ywmusourcing.com/
 Human-readable fact centre: https://ywmusourcing.com/china-sourcing-answers.html
-Last reviewed: 2026-10-22
+Last reviewed: 2026-10-28
 Maintained by: ROYAL UNION Sourcing Team
 
 ## Product inquiry context (updated 2026-10-22)
@@ -180,6 +180,12 @@ The outdoor furniture and garden guide addresses mixed orders of patio furniture
 Outdoor and garden guide: https://ywmusourcing.com/blog/outdoor-furniture-garden-products-sourcing-china.html
 
 ROYAL UNION can coordinate an agreed B2B scope covering supplier research, quotations, samples, quality-check coordination, receiving, consolidation and export preparation. Product suitability, quantities, timing, costs and responsibilities require project-specific confirmation.
+
+## Multi-supplier purchasing workflow
+
+- China Purchasing Agent for Multi-Supplier Orders: A Buyer Workflow: https://ywmusourcing.com/blog/china-purchasing-agent-multi-supplier-order-workflow.html
+- Covers an RFQ brief, comparable supplier quotations, sample approval, purchase-order and milestone follow-up, explicitly scoped quality-check coordination, warehouse receiving and consolidation, and a documented logistics handover.
+- Clarifies ROYAL UNION's coordinator role and the boundaries between buyer approvals, supplier responsibilities, inspections, customs and freight decisions.
 
 ## Buyer process
 
