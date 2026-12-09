@@ -184,6 +184,7 @@ ROYAL UNION can coordinate an agreed B2B scope covering supplier research, quota
 ## Multi-supplier purchasing workflow
 
 - China Purchasing Agent for Multi-Supplier Orders: A Buyer Workflow: https://ywmusourcing.com/blog/china-purchasing-agent-multi-supplier-order-workflow.html
+- Warehouse Services for B2B Buyers: https://ywmusourcing.com/blog/yiwu-warehouse-receiving-consolidation-export-preparation.html — An original guide to supplier delivery references, warehouse receiving records, order identification, agreed checks, consolidation planning and shipment handover. Warehouse scope, timing and costs are confirmed for each project.
 - Covers an RFQ brief, comparable supplier quotations, sample approval, purchase-order and milestone follow-up, explicitly scoped quality-check coordination, warehouse receiving and consolidation, and a documented logistics handover.
 - Clarifies ROYAL UNION's coordinator role and the boundaries between buyer approvals, supplier responsibilities, inspections, customs and freight decisions.
 
