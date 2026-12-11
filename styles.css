@@ -75,3 +75,8 @@
 /* 2026-10 hero carousel controls: center the banner navigation under the first-screen story. */
 .hero-carousel-controls{left:50%;bottom:30px;transform:translateX(-50%);justify-content:center;padding:7px 11px;border-radius:999px;background:rgba(7,20,44,.26);backdrop-filter:blur(6px)}
 @media(max-width:800px){.hero-carousel-controls{left:50%;bottom:22px;transform:translateX(-50%)}}
+
+/* Center the hero description and CTA group to match the centered buyer-path cards. */
+.hero-slide .hero-content>p{text-align:left;margin-inline:auto}
+.hero-slide .hero-content>.hero-actions{margin-inline:auto;justify-content:flex-start}
+@media(max-width:900px){.hero-slide .hero-content>.hero-actions{align-items:flex-start}}
