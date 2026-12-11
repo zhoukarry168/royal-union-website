@@ -61,10 +61,14 @@
 .hero-buyer-paths strong{display:block;margin-bottom:7px;font:800 13px var(--serif);letter-spacing:-.01em;color:#fff}
 .hero-buyer-paths span span,.hero-buyer-paths a span{display:block;color:#d8e4f4;font-size:12px;line-height:1.45}
 .hero-buyer-paths a:hover,.hero-buyer-paths a:focus-visible{border-color:rgba(255,255,255,.68);background:rgba(235,0,54,.76);outline:0}
+.hero-path-b2b{display:flex!important;flex-direction:column;align-items:flex-start;justify-content:space-between}
+.hero-path-cta{display:inline-flex!important;align-items:center;gap:14px;margin-top:10px;padding:8px 11px;background:#eb0036;color:#fff!important;font-size:11px!important;font-weight:800;line-height:1.2!important;opacity:0;visibility:hidden;transform:translateY(5px);transition:opacity .18s ease,transform .18s ease,visibility .18s ease}
+.hero-path-cta>span{display:inline!important;color:#fff!important;font-size:inherit!important;line-height:inherit!important}
+.hero-path-b2b:hover .hero-path-cta,.hero-path-b2b:focus-visible .hero-path-cta{opacity:1;visibility:visible;transform:translateY(0)}
 .hero-buyer-paths--compact{grid-template-columns:repeat(3,minmax(0,1fr))}
 .hero-actions .button-primary[href*="wa.me"]{background:#25d366;color:#062c15;box-shadow:0 10px 28px rgba(37,211,102,.22)}
 .hero-actions .button-primary[href*="wa.me"] span{color:#062c15}
-@media(max-width:900px){.hero-buyer-paths{grid-template-columns:1fr;max-width:560px}.hero-buyer-paths>a,.hero-buyer-paths>span{min-height:auto}.hero-actions{align-items:flex-start;flex-direction:column;gap:16px}.hero-proof{margin-top:38px}}
+@media(max-width:900px){.hero-buyer-paths{grid-template-columns:1fr;max-width:560px}.hero-buyer-paths>a,.hero-buyer-paths>span{min-height:auto}.hero-buyer-paths .hero-path-cta{opacity:1;visibility:visible;transform:none}.hero-actions{align-items:flex-start;flex-direction:column;gap:16px}.hero-proof{margin-top:38px}}
 @media(max-width:520px){h1,.hero-title{font-size:clamp(40px,12vw,52px)}.hero-buyer-paths{margin-top:20px}.hero-buyer-paths>a,.hero-buyer-paths>span{padding:13px 14px}.hero-carousel .hero-slide .hero-content{padding-bottom:118px}}
 
 /* 2026-10 hero CTA alignment: keep the first-screen copy left-readable while centering the primary action buttons. */
