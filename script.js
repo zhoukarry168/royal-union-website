@@ -170,11 +170,18 @@ if (inquiryForm) {
   const messages = formCopy[locale] || formCopy.en;
   const trackFormEvent = (eventName, extraParams = {}) => {
     if (typeof window.gtag === 'function') {
+      let aiSource = '(not_detected)';
+      try {
+        aiSource = sessionStorage.getItem('royal_union_ai_source') || aiSource;
+      } catch (_) {
+        // Analytics attribution is optional; never block a buyer form event.
+      }
       window.gtag('event', eventName, {
         contact_location: 'homepage_form',
         page_path: window.location.pathname,
         page_title: document.title,
         page_language: locale,
+        ai_source: aiSource,
         ...extraParams
       });
     }

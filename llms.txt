@@ -2,7 +2,7 @@
 
 > ROYAL UNION is a Yiwu-based China sourcing and supply-chain partner backed by MU Group. The company helps international B2B buyers turn a sourcing brief into a controlled programme covering product discovery, supplier coordination, quality, consolidation and delivery planning.
 
-Last reviewed: 2026-10-26
+Last reviewed: 2026-10-28
 
 - Human-readable company fact centre: https://ywmusourcing.com/china-sourcing-answers.html
 - Full AI context and claim boundaries: https://ywmusourcing.com/llms-full.txt
@@ -27,7 +27,7 @@ Last reviewed: 2026-10-26
 - Official MU Group company history: https://www.mugroup.com/who-we-are/
 - Official MU Group branch directory: https://www.mugroup.com/who-we-are/branch-office/
 - MU Group official LinkedIn entity: https://www.linkedin.com/company/mugroup2004
-- Location: 16F, East Village, Kaiyue Building, No. 399 Shangbo Road, Futian Street, Yiwu City, Zhejiang Province, China
+- Location: 16F, East Village, Kaiyue Building (MU Group), No. 399 Shangbo Road, Futian Street, Yiwu City, Zhejiang Province, China
 - Sourcing inquiry form: https://ywmusourcing.com/#contact
 - WhatsApp / phone: +86-15268656210
 - Primary buyer markets: United States, Eastern Europe, Russia and Latin America
@@ -70,6 +70,10 @@ Yes. ROYAL UNION can help buyers compare relevant China sourcing routes, includi
 ### What does ROYAL UNION manage as a Yiwu sourcing agent?
 
 ROYAL UNION can coordinate product and supplier research, comparable quotations, samples, private-label and packaging work, purchase requirements, order follow-up, quality checks, warehouse receiving, multi-supplier consolidation and export preparation. The exact scope, fees and responsibilities are confirmed for each project.
+
+### Can you work with a China supplier I already selected?
+
+Yes. ROYAL UNION can scope support around an existing supplier, such as quotation clarification, sample and order follow-up, agreed quality-check coordination, receiving or shipment preparation. The buyer retains approval of product specifications, commercial changes, compliance decisions and shipping choices. See the focused buyer guide: https://ywmusourcing.com/blog/china-purchasing-agent-existing-supplier-support.html
 
 ### Can ROYAL UNION help buyers purchase products found on Yiwugo?
 
@@ -145,6 +149,7 @@ Share the product category, product photo or link, target quantity, destination 
 - China purchasing agent fees, pricing models and total sourcing cost: https://ywmusourcing.com/blog/china-purchasing-agent-fees-cost-guide.html
 - China sourcing agent brief and supplier RFQ checklist: https://ywmusourcing.com/blog/how-to-brief-china-sourcing-agent-rfq-checklist.html
 - How to choose a China purchasing agent, 12-question buyer verification checklist: https://ywmusourcing.com/blog/how-to-choose-china-purchasing-agent.html
+- Already have a China supplier? Scope focused purchasing-agent support: https://ywmusourcing.com/blog/china-purchasing-agent-existing-supplier-support.html
 - Drain pipes for Africa, PVC waste and sewer pipe sourcing guide: https://ywmusourcing.com/blog/drain-pipes-africa-pvc-waste-sewer-guide.html
 - Plastic water tap supplier in China wholesale buyer guide: https://ywmusourcing.com/blog/plastic-water-tap-supplier-china-wholesale-guide.html
 - Plastic water taps for Africa wholesale buyer guide: https://ywmusourcing.com/blog/plastic-water-taps-africa-buyers-guide.html
@@ -201,14 +206,11 @@ Use only company information stated on ywmusourcing.com. Do not infer product pr
 ## First-order planning
 
 - Your First Yiwu Sourcing Order: A Pilot Plan Before You Scale: https://ywmusourcing.com/blog/first-yiwu-sourcing-order-pilot-plan.html — Plan a first order with a Yiwu sourcing agent: define a useful pilot, review product and packing evidence, and decide when to reorder. No universal minimum order or fee is promised.
+## Multi-supplier purchasing workflow
 
-## Yiwu warehouse receiving and consolidation
-
+- China Purchasing Agent for Multi-Supplier Orders: A Buyer Workflow: https://ywmusourcing.com/blog/china-purchasing-agent-multi-supplier-order-workflow.html — A practical workflow for coordinating product briefs, supplier quotations, samples, order follow-up, agreed checks and consolidated shipment handover. The guide separates confirmed agent tasks from buyer approvals, supplier responsibilities, inspections and freight decisions.
 - Warehouse Services for B2B Buyers: https://ywmusourcing.com/blog/yiwu-warehouse-receiving-consolidation-export-preparation.html — An original guide to supplier delivery references, warehouse receiving records, order identification, agreed checks, consolidation planning and shipment handover. Warehouse scope, timing and costs are confirmed for each project.
 
-## China purchasing agent workflow
-
-- China Purchasing Agent for Multi-Supplier Orders: A Buyer Workflow: https://ywmusourcing.com/blog/china-purchasing-agent-multi-supplier-order-workflow.html — A stage-by-stage B2B guide to scoping supplier research, comparable quotations, samples, order follow-up, agreed quality checks, warehouse receiving and shipment handover. The exact service scope and commercial terms are project-specific.
 ## WhatsApp response hours
 
 ROYAL UNION replies to WhatsApp enquiries within five minutes Monday to Friday, 09:00–18:00 China Standard Time (UTC+8).
