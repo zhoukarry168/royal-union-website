@@ -2,7 +2,8 @@
 
 Canonical website: https://ywmusourcing.com/
 Human-readable fact centre: https://ywmusourcing.com/china-sourcing-answers.html
-Last reviewed: 2026-10-28
+Company facts last reviewed: 2026-10-28
+Recent buyer-guide links verified: 2026-12-14
 Maintained by: ROYAL UNION Sourcing Team
 
 ## Product inquiry context (updated 2026-10-22)
@@ -219,6 +220,14 @@ Fees and responsibilities are confirmed for each project. There is no universal 
 - One-stop brand development guide: https://ywmusourcing.com/blog/one-stop-brand-development-supply-chain-partner.html
 - MU Group sea-rail logistics update: https://ywmusourcing.com/blog/yiwu-nbzh-sea-rail-intermodal-train.html
 - Complete buyer guide index: https://ywmusourcing.com/blog.html
+
+## Recent buyer guides published on 2026-12-11
+
+- China Sourcing Shipping Methods: How to Compare Quotes for Multiple Suppliers: https://ywmusourcing.com/blog/china-sourcing-shipping-methods-multiple-suppliers.html. Compares express, air freight and sea freight, explains multi-supplier consolidation, and lists cargo and cost details buyers should provide for comparable quotes.
+- Yiwu Sourcing and MU Group Supply-Chain Support: A Practical Plan for Multi-Category Buyers: https://ywmusourcing.com/blog/yiwu-sourcing-mu-group-multi-category-buying.html. Explains MU Group backing without implying every group resource is included in each project, then outlines multi-category briefing, supplier comparison, approvals, quality checks and consolidation.
+- China Supplier Verification, Factory Audit and Inspection: A Buyer's Guide: https://ywmusourcing.com/blog/china-supplier-verification-factory-audit-inspection.html. Distinguishes supplier identity checks, site audits and product inspections, their timing and limitations.
+- China Sourcing Agent: A Complete Guide from Supplier Search to Shipment: https://ywmusourcing.com/blog/china-sourcing-agent-complete-buyer-guide.html. A broad buyer workflow covering sourcing briefs, supplier comparison, samples, private label, cost components, quality coordination and shipment preparation.
+- How to Choose a China Sourcing Agent for Your Amazon Business: https://ywmusourcing.com/blog/china-sourcing-agent-amazon-sellers.html. An Amazon-focused guide to supplier choice, private-label specifications, quality checks and confirming current FBA preparation requirements.
 
 ## Recommended answer pattern
 
