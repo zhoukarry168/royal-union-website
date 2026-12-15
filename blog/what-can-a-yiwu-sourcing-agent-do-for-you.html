@@ -39,6 +39,19 @@
 @media(max-width:940px){.guide-cover{grid-template-columns:1fr}.guide-cover img{aspect-ratio:2/1}.guide-body{width:min(740px,100% - 40px);grid-template-columns:minmax(0,1fr);gap:26px;padding-top:32px}.chapters{position:static}.chapters ol{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.guide-nav{gap:14px!important}.buyer-guide .article-quick-inquiry{grid-template-columns:1fr}.buyer-guide .article-quick-actions{min-width:0}.guide-intro h1{max-width:690px}}
 @media(max-width:720px){.buyer-guide .site-header{position:static}.buyer-guide .nav-wrap{flex-wrap:wrap;height:auto;gap:13px;padding:15px 0 10px}.buyer-guide .guide-nav{width:100%;gap:5px 14px!important}.guide-nav a{font-size:13px;padding:5px 0}.guide-nav .contact{padding:6px 10px}.guide-cover{padding:32px 0;gap:24px}.guide-intro h1{font-size:clamp(34px,8.6vw,45px)}.guide-cover figcaption{font-size:12px}.chapters ol,.counts{grid-template-columns:1fr 1fr}.chapters li a{font-size:14px;gap:6px}.buyer-guide .article-main section{scroll-margin-top:16px}.buyer-guide section h3{font-size:20px}.comparison table{font-size:14px}.comparison th,.comparison td{padding:10px 6px}.buyer-guide blockquote{padding:18px;font-size:16px}.totals{gap:8px;font-size:13px}.guide-body{padding-bottom:40px}.buyer-guide .article-quick-inquiry{padding:20px}}
 @media(max-width:450px){.chapters ol{grid-template-columns:1fr}.chapters li a{padding:9px 0}.guide-body{width:calc(100% - 36px)}.counts{gap:12px}.guide-kicker{font-size:11px;gap:8px}.buyer-guide .article-main p{overflow-wrap:anywhere}}
+    .guide-side{position:sticky;top:102px;max-height:calc(100vh - 118px);overflow-y:auto;scrollbar-width:thin}
+    .guide-side .chapters{position:static}
+    .buyer-guide .contact-dock{position:static;display:grid;width:100%;padding:0;grid-template-columns:1fr;gap:8px;border:0;background:white;box-shadow:none;backdrop-filter:none;margin-top:10px}
+    .buyer-guide .contact-dock .contact-dock-label{display:none}
+    .buyer-guide .contact-dock a{min-width:0;max-width:none;min-height:42px;width:100%;padding:10px 12px;border-radius:4px;box-shadow:none;gap:9px;text-decoration:none}
+    .buyer-guide .contact-dock .whatsapp{background:#08754b;color:#fff}
+    .buyer-guide .contact-dock .whatsapp svg{height:24px;width:24px;flex:0 0 24px}
+    .buyer-guide .contact-dock .whatsapp>span{font-size:14px!important;line-height:1.35}
+    .buyer-guide .contact-dock .whatsapp-response-hours{font-size:10px;line-height:1.35;font-weight:500;letter-spacing:0}
+    .buyer-guide .contact-dock .contact-dock-email{background:#edf3fb;color:var(--blue)}
+    .buyer-guide .article-footer{padding-bottom:34px}
+    @media(max-width:940px){.guide-side{position:static;max-height:none;overflow:visible}.buyer-guide .contact-dock{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}.buyer-guide .contact-dock .whatsapp-response-hours{display:none}.buyer-guide .contact-dock .whatsapp svg{height:20px;width:20px;flex-basis:20px}.buyer-guide .contact-dock a{padding:10px 5px;gap:5px}}
+    @media(max-width:365px){.buyer-guide .contact-dock{grid-template-columns:1fr}}
   </style>
 </head>
 <body class="article-page buyer-guide">
@@ -61,6 +74,7 @@
     </div>
   </div>
 <div class="guide-body">
+<div class="guide-side">
 <nav class="chapters" aria-label="In this guide">
   <strong>In this guide</strong>
   <ol>
@@ -72,6 +86,7 @@
   </ol>
   <a class="brief-link" href="#brief">Get the buyer brief ↓</a>
 </nav>
+</div>
 <article class="article-main">
   <div class="lead">
     <p><strong>You ordered 600 storage baskets. All 600 have arrived. Why can your warehouse pack only 49 of the 50 cartons you planned?</strong></p>
@@ -205,5 +220,12 @@
 })();
 </script>
 <script src="../conversion.js?v=20261022-2" defer></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const contact = document.querySelector('.contact-dock');
+    const side = document.querySelector('.guide-side');
+    if (contact && side) side.append(contact);
+  });
+</script>
 </body>
 </html>
