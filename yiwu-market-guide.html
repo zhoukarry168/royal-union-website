@@ -11,7 +11,7 @@
       gtag('js', new Date());
       gtag('config', 'G-571HE8S38F');
     </script>
-    <meta name="description" content="Plan Yiwu Market visits with District 1–3 category maps, sourcing tips and on-the-ground guidance from ROYAL UNION for international buyers." />
+    <meta name="description" content="Explore Yiwu Market Districts 1–3 by product category. Compare per-piece and per-pack quotes, carton quantities and minimum orders with a worked example." />
     <meta name="author" content="ROYAL UNION" />
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
     <meta name="theme-color" content="#0d2d5f" />
@@ -21,13 +21,13 @@
     <meta property="og:site_name" content="ROYAL UNION" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:title" content="Yiwu Market Guide: Districts 1–3 | ROYAL UNION" />
-    <meta property="og:description" content="Use the category maps for Yiwu International Trade Market Districts 1, 2 and 3 to plan a more focused sourcing visit." />
+    <meta property="og:description" content="Explore Yiwu Market Districts 1–3 by product category. Compare per-piece and per-pack quotes, carton quantities and minimum orders with a worked example." />
     <meta property="og:url" content="https://ywmusourcing.com/yiwu-market-guide.html" />
     <meta property="og:image" content="https://ywmusourcing.com/assets/images/yiwu-market-district-1-map.jpg" />
     <meta property="og:image:alt" content="Yiwu International Trade Market District 1 category map" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Yiwu Market Guide: Districts 1 to 3 | ROYAL UNION" />
-    <meta name="twitter:description" content="Use category maps for Yiwu International Trade Market Districts 1, 2 and 3 to plan a more focused sourcing visit." />
+    <meta name="twitter:description" content="Explore Yiwu Market Districts 1–3 by product category. Compare per-piece and per-pack quotes, carton quantities and minimum orders with a worked example." />
     <meta name="twitter:image" content="https://ywmusourcing.com/assets/images/yiwu-market-district-1-map.jpg" />
     <meta name="twitter:image:alt" content="Yiwu International Trade Market District 1 category map" />
     <link rel="alternate" type="application/rss+xml" title="ROYAL UNION Blog &amp; Insights" href="https://ywmusourcing.com/feed.xml" />
@@ -42,7 +42,7 @@
     <script src="yiwu-market-video.js" defer></script>
     <script src="yiwu-market-districts.js" defer></script>
     <script type="application/ld+json">
-      {"@context":"https://schema.org","@type":"WebPage","@id":"https://ywmusourcing.com/yiwu-market-guide.html#webpage","url":"https://ywmusourcing.com/yiwu-market-guide.html","name":"Yiwu Market Guide: Districts 1–3 | ROYAL UNION","description":"A practical guide to Yiwu International Trade Market Districts 1, 2 and 3 for international buyers.","isPartOf":{"@id":"https://ywmusourcing.com/#website"},"about":{"@id":"https://ywmusourcing.com/#organization"},"inLanguage":"en","dateModified":"2026-10-22"}
+      {"@context":"https://schema.org","@type":"WebPage","@id":"https://ywmusourcing.com/yiwu-market-guide.html#webpage","url":"https://ywmusourcing.com/yiwu-market-guide.html","name":"Yiwu Market Guide: Districts 1–3 | ROYAL UNION","description":"Explore Yiwu Market Districts 1–3 by product category. Compare per-piece and per-pack quotes, carton quantities and minimum orders with a worked example.","isPartOf":{"@id":"https://ywmusourcing.com/#website"},"about":{"@id":"https://ywmusourcing.com/#organization"},"inLanguage":"en","dateModified":"2026-12-18"}
     </script>
     <script type="application/ld+json">
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ywmusourcing.com/"},{"@type":"ListItem","position":2,"name":"Yiwu Market Guide","item":"https://ywmusourcing.com/yiwu-market-guide.html"}]}
@@ -50,18 +50,137 @@
     <script type="application/ld+json">
       {"@context":"https://schema.org","@type":"VideoObject","name":"MU Group in Yiwu","description":"A short introduction to MU Group's presence and operations in Yiwu, China.","thumbnailUrl":"https://ywmusourcing.com/assets/images/mu-group-in-yiwu-video-poster-fast.webp","contentUrl":"https://ywmusourcing.com/assets/videos/mu-group-in-yiwu.mp4","embedUrl":"https://ywmusourcing.com/yiwu-market-guide.html#mu-group-in-yiwu","uploadDate":"2025-04-10","duration":"PT1M59S","publisher":{"@id":"https://ywmusourcing.com/#organization"}}
     </script>
+    <style>
+      .market-jump {display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;padding-block:18px;border-block:1px solid var(--line);font-size:15px;font-weight:700}
+      .market-jump a {color:var(--blue);padding-block:6px}
+      .market-jump a:hover,.quote-text a {text-decoration:underline;text-underline-offset:4px}
+      .market-jump a:last-child {margin-left:auto}
+      #quote-units,.district-section[id] {scroll-margin-top:20px}
+      .quote-demo {padding:clamp(44px,6vw,84px) 0;background:#f4f6fa;color:var(--ink)}
+      .quote-demo h2 {max-width:850px;margin:12px 0 20px;font-size:clamp(30px,4vw,48px);line-height:1.12;letter-spacing:-.035em}
+      .quote-text {max-width:820px;font-size:17px;line-height:1.65;color:#40516a;margin:12px 0 18px}
+      .quote-text a {color:var(--blue);font-weight:700}
+      .quote-demo h3 {font-size:21px;line-height:1.28;margin:0 0 10px}
+      .quote-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:#fff;border:1px solid #d4deec;margin:26px 0;max-width:968px}
+      .quote-card {min-width:0;padding:clamp(18px,2.6vw,32px)}
+      .quote-card+.quote-card {border-left:1px solid #d4deec}
+      .quote-card p {font-size:16px;line-height:1.55;color:#40516a;margin:8px 0}
+      .quote-card .quote-total {font-size:clamp(22px,2.5vw,30px);font-variant-numeric:tabular-nums;color:#143669;display:block;margin-top:18px;overflow-wrap:anywhere}
+      .quote-controls {grid-column:1/-1;background:#102d5c;color:white;padding:18px clamp(18px,2.6vw,32px)}
+      .quote-controls label {display:block;font-size:17px;font-weight:700;margin-bottom:10px}
+      .quote-buttons {display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+      .quote-buttons input,.quote-buttons button {border:1px solid #b5c9e7;border-radius:4px;font:inherit;font-size:16px;padding:10px 14px;min-height:44px}
+      .quote-buttons input {width:142px;background:#fff;color:#102d5c}
+      .quote-buttons button {font-weight:700;cursor:pointer;color:#fff;background:#204787}
+      .quote-buttons button:hover {background:#365d9d}
+      .quote-buttons :focus-visible {outline:3px solid #ffcf60;outline-offset:3px}
+      .quote-controls small {display:block;font-size:14px;color:#d7e4fc;margin-top:10px;line-height:1.45}
+      .quote-outcome {grid-column:1/-1;margin:0;border-top:1px solid #d4deec;background:#e3ecfb;padding:16px clamp(18px,2.6vw,32px);color:#102d5c;font-size:17px;line-height:1.5;font-weight:700}
+      .quote-request {margin:16px 0 20px;max-width:840px;padding:18px 22px;border-left:4px solid var(--red);background:#fff;color:#263959;font-size:17px;line-height:1.62}
+      #market-quote-contact .contact-dock{position:static;width:min(100%,440px);margin:24px 0 0;box-shadow:none;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}
+      #market-quote-contact .contact-dock a{min-width:0}
+      @media (min-width:721px){@supports(grid-template-rows:subgrid){.quote-card{display:grid;grid-row:span 4;grid-template-rows:subgrid}}}
+      @media (max-width:720px){
+        .market-jump{gap:6px 16px;font-size:14px}.market-jump a:last-child{margin-left:0}
+        .quote-grid{grid-template-columns:minmax(0,1fr)}.quote-card+.quote-card{border:0;border-top:1px solid #d4deec}
+        .quote-buttons button,.quote-buttons input{padding:9px 11px}.quote-buttons input{width:110px}
+      }
+    </style>
   </head>
   <body class="market-guide-page">
     <div class="utility-bar"><div class="container utility-inner"><span>Based in Yiwu · Serving buyers worldwide</span><a href="index.html#contact" data-inquiry-form-link>Sourcing inquiry form</a><a href="https://wa.me/8615268656210" target="_blank" rel="noreferrer">WhatsApp: +86 152 6865 6210</a></div></div>
     <header class="guide-site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="ROYAL UNION home"><img src="assets/images/royal-union-mark.png" alt="ROYAL UNION" /><span>ROYAL<br /><b>UNION</b></span></a><nav class="guide-nav" aria-label="Guide navigation"><a href="index.html">Home</a><a href="blog.html">Insights</a><a class="guide-nav-cta" href="index.html#contact">Get a sourcing plan <span>→</span></a></nav></div></header>
     <main>
-      <section class="guide-hero"><div class="container guide-hero-grid"><div><p class="guide-kicker"><span></span> Sourcing Hub · Yiwu, China</p><h1>Yiwu Market <em>Guide.</em></h1><p>Use these district maps to make your market visit more focused. Start with the product category, shortlist the right areas, then turn promising finds into a controlled sourcing plan.</p><div class="guide-hero-actions"><a class="button" href="#districts">Explore Districts 1–3 <span>↓</span></a><a class="guide-text-link" href="index.html#contact">Plan a guided sourcing visit <span>→</span></a></div></div><aside class="guide-hero-note"><b>Before you walk the market</b><span>Bring product photos, your target quantity, target price, destination market and any packaging or compliance requirements.</span></aside></div></section>
+      <section class="guide-hero"><div class="container guide-hero-grid"><div><p class="guide-kicker"><span></span> Sourcing Hub · Yiwu, China</p><h1>Yiwu Market <em>Guide.</em></h1><p>Find the right district for your product, then compare booth quotes by piece, retail pack and full carton.</p><div class="guide-hero-actions"><a class="button" href="#districts">Explore Districts 1–3 <span>↓</span></a><a class="guide-text-link" href="index.html#contact">Plan a guided sourcing visit <span>→</span></a></div></div><aside class="guide-hero-note"><b>Before you walk the market</b><span>Bring product photos, your target quantity, target price, destination market and any packaging or compliance requirements.</span></aside></div></section>
       <section class="guide-overview"><div class="container"><div class="guide-section-heading"><p>How to use this guide</p><h2>Find the right starting point—then compare before you decide.</h2></div><div class="guide-steps"><div><b>01</b><h3>Start with the category</h3><p>Use the maps to identify the districts and floors most relevant to your product brief.</p></div><div><b>02</b><h3>Build a shortlist</h3><p>Compare product variants, price basis, MOQ, packaging options and supplier capability.</p></div><div><b>03</b><h3>Control the order</h3><p>Move selected products through sample approval, quality checks, consolidation and delivery planning.</p></div></div></div></section>
+      <nav class="container market-jump" aria-label="In this guide"><a href="#district-1">District 1 · Gifts</a><a href="#district-2">District 2 · Hardware</a><a href="#district-3">District 3 · Stationery</a><a href="#quote-units">Compare quotes</a><a href="#mu-group-in-yiwu">MU Group in Yiwu</a></nav>
       <section class="districts" id="districts" aria-label="Yiwu International Trade Market district guides">
         <section class="district-section" id="district-1"><div class="container district-grid"><figure class="district-map"><img src="assets/images/yiwu-market-district-1-map-fast.webp" alt="Yiwu International Trade Market District 1 floor and category map" width="900" height="1134" loading="lazy" decoding="async" fetchpriority="low" /><figcaption>District 1 category and floor overview.</figcaption></figure><div class="district-copy"><p class="district-label">District 1</p><h2>Gifts, crafts, toys and accessories.</h2><p>District 1 is a strong starting point for seasonal and gift-led ranges. It is especially relevant when you are sourcing toy, craft, artificial-flower, jewellery or decorative-product programmes.</p><div class="floor-list"><div><b>1F</b><span>Artificial flowers, flower components, stuffed toys, ordinary toys, electric toys and inflatable toys.</span></div><div><b>2F</b><span>Jewellery and accessories, plus hair ornaments.</span></div><div><b>3F</b><span>Photo frames, tourist crafts, decorative and festive crafts, porcelain and crystals.</span></div><div><b>4F</b><span>Factory outlets and category-specific supplier comparisons.</span></div></div><a class="guide-inline-link" href="index.html#contact">Source District 1 categories with us <span>→</span></a></div></div></section>
         <section class="district-section district-section-alt" id="district-2"><div class="container district-grid district-grid-reverse"><figure class="district-map"><img src="assets/images/yiwu-market-district-2-map-fast.webp" alt="Yiwu International Trade Market District 2 floor and category map" width="900" height="1203" loading="lazy" decoding="async" fetchpriority="low" /><figcaption>District 2 category and floor overview.</figcaption></figure><div class="district-copy"><p class="district-label">District 2</p><h2>Hardware, bags, umbrellas, electronics and tools.</h2><p>District 2 concentrates practical consumer goods and hardware-led categories. It is a useful route for buyers developing home, utility, travel, tool and electronics-adjacent product ranges.</p><div class="floor-list"><div><b>1F</b><span>Umbrellas, bags and suitcases, leather goods, pouches and packaging.</span></div><div><b>2F</b><span>Hardware tools, tool parts, components, engineering items and fittings.</span></div><div><b>3F</b><span>Machinery and hardware, telecommunications equipment and small household appliances.</span></div><div><b>4F</b><span>Factory outlet center and specialized business halls.</span></div><div><b>5F</b><span>Foreign-trade sourcing and service center; confirm the current access point before your visit.</span></div></div><a class="guide-inline-link" href="index.html#contact">Build a District 2 supplier shortlist <span>→</span></a></div></div></section>
         <section class="district-section" id="district-3"><div class="container district-grid"><figure class="district-map"><img src="assets/images/yiwu-market-district-3-map-fast.webp" alt="Yiwu International Trade Market District 3 floor and category map" width="900" height="1229" loading="lazy" decoding="async" fetchpriority="low" /><figcaption>District 3 category and floor overview.</figcaption></figure><div class="district-copy"><p class="district-label">District 3</p><h2>Stationery, cosmetics, educational toys and fashion components.</h2><p>District 3 is particularly relevant for office and school ranges, beauty accessories, cultural goods and product components. It can support both retail assortment work and more detailed private-label development.</p><div class="floor-list"><div><b>1F</b><span>Pens, ink and paper products, Spring Festival pictures, wall calendars and couplets.</span></div><div><b>2F</b><span>Office supplies and stationery, sports equipment and leisure products.</span></div><div><b>3F</b><span>Cosmetics, mirrors and combs, buttons, zippers, clothing accessories and educational toys.</span></div><div><b>4F</b><span>Factory outlet center and category-specific halls; verify the exact supplier location before your visit.</span></div></div><a class="guide-inline-link" href="index.html#contact">Discuss a District 3 sourcing visit <span>→</span></a></div></div></section>
       </section>
+      <section id="quote-units" class="quote-demo" aria-labelledby="quote-title">
+        <div class="container">
+          <p class="district-label">District 3 · Stationery buying example</p>
+          <h2 id="quote-title">Is the price per pen, per pack or per carton?</h2>
+          <p class="quote-text">Imagine you need 300 retail packs for a school supply order. Each pack contains one black, one blue and one red pen. At the Yiwu wholesale market, one booth quotes CNY 0.80 per loose pen. Another quotes CNY 2.60 for a finished three-pack. Three loose pens cost CNY 2.40, but how many do you actually have to buy?</p>
+          <p class="quote-text">Ask for both the <strong>minimum order quantity (MOQ)</strong> and the <strong>order multiple</strong>. The MOQ is the smallest order the supplier accepts. The order multiple tells you how much you can add at a time. In this fictional example both booths accept one carton as the minimum and sell only full cartons.</p>
+          <div class="quote-grid">
+            <div id="pack-controls" class="quote-controls" hidden>
+              <label for="pack-demand">How many three-packs do you need?</label>
+              <div class="quote-buttons">
+                <input id="pack-demand" type="number" value="300" min="1" max="100000" step="1" inputmode="numeric" aria-describedby="pack-tip" />
+                <button type="button" id="pack-try">Try 288</button>
+                <button type="button" id="pack-reset">Reset to 300</button>
+              </div>
+              <small id="pack-tip">Enter 1 to 100,000 whole packs. The sample prices and carton sizes stay fixed.</small>
+            </div>
+            <div class="quote-card">
+              <h3>Booth A · Loose pens</h3>
+              <p>CNY 0.80 per pen. Each carton holds 144 pens, 48 of each colour. That makes 48 complete sets before packing.</p>
+              <strong class="quote-total" id="loose-total">CNY 806.40</strong>
+              <p id="loose-count">7 cartons × 144 pens = 1,008 pens</p>
+              <p id="loose-extra">108 pens left after making 300 packs. Add the cost of packing.</p>
+            </div>
+            <div class="quote-card">
+              <h3>Booth B · Finished packs</h3>
+              <p>CNY 2.60 per three-pack. Each carton holds 50 retail packs with the agreed colour mix. Packing is included.</p>
+              <strong class="quote-total" id="ready-total">CNY 780.00</strong>
+              <p id="ready-count">6 cartons × 50 packs = 300 packs</p>
+              <p id="ready-extra">No spare packs.</p>
+            </div>
+            <p class="quote-outcome" id="quote-outcome" role="status" aria-atomic="true">For 300 packs, Booth B’s invoice is CNY 26.40 lower. Booth A would also need a separate packing quote.</p>
+          </div>
+          <p class="quote-text">For the original 300-pack order, six cartons from A would give you only 288 sets. Ordering the seventh leaves 36 pens of each colour for a possible reorder. Those pens still have value if you can use them. Compare the first payment separately from the cost of each pack you expect to sell. These illustrative totals exclude freight, taxes and agent fees.</p>
+          <h3>What to ask before leaving the booth</h3>
+          <p class="quote-text">Put the booth number, item code and a dated photo of the sample together. Record whether the quote applies to ready stock or a custom run. Then ask the supplier or your Yiwu sourcing agent for written confirmation.</p>
+          <blockquote class="quote-request">Please quote 300 retail packs of item [code], with one black, one blue and one red pen in each. What is the minimum per colour? Can we buy a partial carton? Please show the carton quantity, packing charge and total payable. Would our logo change the minimum or delivery date?</blockquote>
+          <p class="quote-text">Keep each reply in the <a href="blog/how-to-brief-china-sourcing-agent-rfq-checklist.html#blank-sheet">supplier comparison sheet</a>. For a wider range, use the <a href="blog/stationery-sourcing-agent-china.html#pack-basis">stationery buying checklist</a> to confirm the contents of each pack.</p>
+          <div id="market-quote-contact"></div>
+        </div>
+      </section>
+      <script>
+        (() => {
+          const field = id => document.getElementById(id);
+          const demand = field('pack-demand');
+          const set = (id, text) => { field(id).textContent = text; };
+          const qty = (n, unit) => n.toLocaleString('en-US') + ' ' + unit + (n === 1 ? '' : 's');
+          const money = cents => 'CNY ' + (cents / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+          function render() {
+            const packs = demand.valueAsNumber;
+            if (!Number.isInteger(packs) || packs < 1 || packs > 100000) {
+              demand.setAttribute('aria-invalid', 'true');
+              for (const id of ['loose-total','loose-count','loose-extra','ready-total','ready-count','ready-extra']) set(id, '');
+              set('quote-outcome', 'Enter a whole number of packs from 1 to 100,000.');
+              return;
+            }
+            demand.removeAttribute('aria-invalid');
+            const a = Math.ceil(packs / 48);
+            const b = Math.ceil(packs / 50);
+            const spare = a * 144 - packs * 3;
+            const extra = b * 50 - packs;
+            const loose = a * 144 * 80;
+            const ready = b * 50 * 260;
+            set('loose-total', money(loose));
+            set('ready-total', money(ready));
+            set('loose-count', qty(a, 'carton') + ' × 144 pens = ' + qty(a * 144, 'pen'));
+            set('ready-count', qty(b, 'carton') + ' × 50 packs = ' + qty(b * 50, 'pack'));
+            set('loose-extra', (spare ? qty(spare, 'pen') + ' left after making ' + qty(packs, 'pack') + '.' : 'No spare pens.') + ' Add the cost of packing.');
+            set('ready-extra', extra ? qty(extra, 'spare pack') + '.' : 'No spare packs.');
+            const conclusion = loose === ready ? 'both goods totals are equal.' : 'Booth ' + (loose < ready ? 'A' : 'B') + '’s invoice is ' + money(Math.abs(loose - ready)) + ' lower. ' + (loose < ready ? 'Check whether packing costs more than the difference.' : 'Booth A would also need a separate packing quote.');
+            set('quote-outcome', 'For ' + qty(packs, 'pack') + ', ' + conclusion);
+          }
+          demand.addEventListener('input', render);
+          field('pack-try').addEventListener('click', () => { demand.value = '288'; render(); });
+          field('pack-reset').addEventListener('click', () => { demand.value = '300'; render(); });
+          field('pack-controls').hidden = false;
+          render();
+          document.addEventListener('DOMContentLoaded', () => {
+            const contact = document.querySelector('.contact-dock');
+            if (contact) field('market-quote-contact').append(contact);
+          });
+        })();
+      </script>
       <section class="guide-planning"><div class="container guide-planning-grid"><div><p class="district-label">The practical next step</p><h2>A map gives you direction.<br /><em>Local execution gives you control.</em></h2></div><div><p>A productive Yiwu visit is not measured by how many booths you see. It is measured by the quality of your shortlist, the clarity of your product requirements and the decisions you can take after the visit.</p><ul><li>Supplier comparison against your product and target price.</li><li>Sample, packaging and specification follow-up.</li><li>Quality-control and consolidation planning before export.</li></ul><a class="button" href="index.html#contact">Get a sourcing plan <span>→</span></a></div></div></section>
       <section class="guide-disclaimer"><div class="container"><p><b>Guide note:</b> These maps are intended as a practical starting point for category planning. Shop locations, category mix and market arrangements can change; confirm the current location and supplier suitability before travel or order placement. For a cross-district view of product categories by level, see our <a href="blog/yiwu-market-floor-by-floor-buyer-guide.html">Yiwu market floor-by-floor buyer guide</a>.</p></div></section>
       <section class="guide-video" id="mu-group-in-yiwu" aria-labelledby="yiwu-video-title"><div class="container guide-video-grid"><div class="guide-video-copy"><p class="district-label">Yiwu in motion</p><h2 id="yiwu-video-title">See the sourcing hub<br /><em>behind the guide.</em></h2><p>Watch a short introduction to MU Group in Yiwu and the local ecosystem behind product discovery, supplier coordination and export-ready execution.</p><p class="guide-video-note">1 minute 59 seconds · Optimised for web playback</p></div><div class="guide-video-frame"><video controls playsinline preload="none" poster="assets/images/mu-group-in-yiwu-video-poster-fast.webp" aria-label="MU Group in Yiwu video"><source src="assets/videos/mu-group-in-yiwu.mp4" type="video/mp4" />Your browser does not support embedded video. <a href="assets/videos/mu-group-in-yiwu.mp4">Download the video</a>.</video></div></div></section>
